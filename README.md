@@ -7,7 +7,7 @@ This repository contains the verified extracted datasets and analytical scripts 
 - **Authors:** Negin Sane (`N.sane78@yahoo.com`), Maziar Afshar (`maziar.afshar@yahoo.com`), Yousef Moradi, PhD (`yousefmoradi211@yahoo.com`)
 - **Affiliation:** Health Metrics and Evaluation Research Center, Research Institute for Health Development, Kurdistan University of Medical Sciences, Sanandaj, Iran
 - **Code Author:** Maziar Afshar (`maziar.afshar@yahoo.com`)
-- **Corresponding Author:** Yousef Moradi, PhD (`yousefmoradi211@yahoo.com`)
+- **Corresponding Author:** Maziar Afshar, MD (`maziar.afshar@yahoo.com`)
 
 ## Repository Structure
 
